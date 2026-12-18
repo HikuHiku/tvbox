@@ -4,7 +4,7 @@
     "sites": [
         {
             "key": "点我切源",
-            "name": "片单┃ <修复所有>",
+            "name": "片单┃ <Fix夸父 AI 瓜子>",
             "type": 3,
             "api": "csp_DouDouGuard",
             "indexs": 1,
@@ -267,10 +267,9 @@
     ],
     "lives": [
         {
-            "name": "综合",
+            "name": "Supprise0901",
             "type": 0,
-            "url": "http://193.123.86.190:14888/TV/iptv.php",
-            "ua": "bingcha/1.1 (mianfeifenxiang)",
+            "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
             "playerType": 2
         },
         {
