@@ -3,16 +3,6 @@
     "wallpaper": "https://动态壁纸.饭.eu.org/",
     "sites": [
         {
-            "key": "点我切源",
-            "name": "片单┃ <Fix夸父 AI 瓜子>",
-            "type": 3,
-            "api": "csp_DouDouGuard",
-            "indexs": 1,
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 0
-        },
-        {
             "key": "粤迷",
             "name": "🦊粤迷┃港剧",
             "type": 3,
@@ -267,7 +257,7 @@
     ],
     "lives": [
         {
-            "name": "Supprise0901",
+            "name": "Supprise",
             "type": 0,
             "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
             "playerType": 2
