@@ -7,7 +7,7 @@
     "sites": [
         {
             "key": "豆瓣",
-            "name": "豆瓣┃推荐",
+            "name": "菜妮丝-主页",
             "type": 3,
             "api": "csp_DouDouGuard",
             "searchable": 0,

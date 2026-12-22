@@ -5,7 +5,7 @@
     "sites": [
         {
             "key": "豆瓣",
-            "name": "🔄请先点击👇【网盘配置 ● 享受4K画质】",
+            "name": "软件小哥-主页",
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0,
